@@ -16,6 +16,15 @@ The tree repository is defined as followed:
 ├── notebook
 └── scripts
 ```
+More details are available here:
+* [Contrib](#contrib)
+* [Data](#data)
+* [Doc](#doc)
+* [Figs](#figs)
+* [Msg](#msg)
+* [Notebook](#notebook)
+* [Scripts](#scripts)
+
 ## contrib
 
 The folder `contrib/` is used to store unofficial code which are still been tested or used only for research purposes.
