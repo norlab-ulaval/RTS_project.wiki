@@ -43,16 +43,16 @@ In progress :construction:
 ### Relevant topics Warthog
 |    Name   |                     Description                     |
 |:---------:|:---------------------------------------------------:|
-|/theodolite_master/theodolite_correction_timestamp|         |
-|/theodolite_master/theodolite_data| |
-|/imu/data||
-|/warthog_velocity_controller/odom| |
+|/theodolite_master/theodolite_correction_timestamp|Topic which records the time corrections between the master and the clients|
+|/theodolite_master/theodolite_data|Topic which records each RTS data collected by the Raspberry Pi|
+|/imu/data|Topic which records the imu data of the robot|
+|/warthog_velocity_controller/odom|Topic which records the odometry of the robot|
 
 ### Relevant topics Marmotte
 |    Name   |                     Description                     |
 |:---------:|:---------------------------------------------------:|
-|/theodolite_master/theodolite_correction_timestamp|         |
-|/theodolite_master/theodolite_data| |
-|/MTI_imu/data||
-|/odom| |
+|/theodolite_master/theodolite_correction_timestamp|Topic which record the time corrections between the master and the clients|
+|/theodolite_master/theodolite_data|Topic which records each RTS data collected by the Raspberry Pi|
+|/MTI_imu/data|Topic which records the imu data of the robot|
+|/odom|Topic which records the odometry of the robot|
 
