@@ -74,7 +74,7 @@ This folder contains figures about the experiments.
 
 ### filtered_prediction
 
-This folder contains the data processed and interpolated by the pre-processing pipeline. The name of the file `f-1-2-3-4-5-6-7(-8)_9.txt` refers to the parameters used by the pre-processing pipeline:
+This folder contains the data processed and interpolated by the pre-processing pipeline. The name of the file `f-1-2-3-4-5-6-7(-8)_9.csv` refers to the parameters used by the pre-processing pipeline:
 1. `Tau_r`, threshold applied on the prism speed [m/s]
 2. `Tau_a`, threshold applied on the RTS azimuth [deg/s]
 3. `Tau_e`, threshold applied on the RTS elevation [deg/s]
@@ -87,6 +87,8 @@ This folder contains the data processed and interpolated by the pre-processing p
 > * MGPO: Multiple Gaussian Process Output (not studied yet)
 8. If the Gaussian Process is used, this number is the restart number of the Gaussian Process training
 9. ID of the prism
+
+These files contain the timestamp and positions of the prism line by line. If the Gaussian Process was used, the prediction is also stored for each axis.  
 
 ### gps_data
 
@@ -108,9 +110,34 @@ This folder contains files which recorded the rigid transformations computed for
 
 ### raw_prediction
 
+This folder contains the data processed and interpolated by the pre-processing pipeline, without the module 1 used. The name of the file `nf-1-2-3-5(-6)_7.csv` refers to the parameters used by the pre-processing pipeline:
+1. `Tau_s`, threshold applied on the split and merge protocol [s]
+2. `Tau_l`, threshold applied on the sub-intervals time [s]
+3. `Delta_t`, value to cut the edge of the sub-intervals computed after the split and merge protocol [s]
+4. Type of interpolation used. Can be different type of interpolation:
+> * L: linear interpolation
+> * SGP: Gaussian Process computed with the Stheno library
+> * MGPO: Multiple Gaussian Process Output (not studied yet)
+5. If the Gaussian Process is used, this number is the restart number of the Gaussian Process training
+6. ID of the prism
+
+These files contain the timestamp and positions of the prism line by line. If the Gaussian Process was used, the prediction is also stored for each axis. 
 
 ### sensors_extrinsic_calibration
 
+This folder contains two files, one with the raw data of the sensor position taken by a RTS. The other contains the results of the sensor extrinsic calibration.
+
+The first file `calibration_raw.csv` has this template: `1.1 1.2 1.3 2.1 2.2 2.3 3.1 3.2 3.3 4.1 4.2 4.3 5.1 5.2 6`
+1. First three values refer to the azimuth measured by the RTS. Each correspond respectively to the degrees, minutes degrees and second degrees values.
+2. Second three values refer to the azimuth uncertainty measured by the RTS. Each correspond respectively to the degrees, minutes degrees and second degrees values.
+3. Third three values refer to the elevation measured by the RTS. Each correspond respectively to the degrees, minutes degrees and second degrees values.
+4. Fourth three values refer to the elevation uncertainty measured by the RTS. Each correspond respectively to the degrees, minutes degrees and second degrees values.
+5. These two values are the range to the target measured by the RTS and its uncertainty in meters.
+6. Value for the end of the line
+
+The second file `calibration_results.csv` contains values about the inter-prim or inter-GPS distances.
+The first three values are always the inter-prism distance values in meters, respectively the distance between the prisms 1-2, 1-3 and 2-3.
+The next three values are the inter-GPS distance values in meters, respectively the distance between the GPS 1-2, 1-3 and 2-3.
 
 ### static_points
 
