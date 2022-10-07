@@ -170,7 +170,27 @@ Two messages are defined, one for the time correction and the other one for the 
 
 ## Notebook
 
-The folder `notebook/` is used to store the notebooks to process the data coming from the RTS. Each notebook in this folder does a special processing, or can be used to see the data gathered.
+The folder `notebook/` is used to store the notebooks to process the data coming from the RTS. Each notebook in this folder does a special processing, or can be used to see the data gathered. 
+Description of the notebook are explained here:
+
+* **Analysis_outliers_drop.ipynb**: Notebook which studies the impact of the pre-processing pipeline modules. specifically on the points removed by it.
+* **Analysis_sensibility_and_ablation_tests.ipynb**: Notebook which analysis the sensibility of the different module parameters.
+* **Check_length_time_dataset.ipynb**: Notebook used to check the length of the dataset.
+* **Check_predicted_data.ipynb**: Notebook used to check the predicted data coming from the pre-processing pipeline.
+* **Check_raw_data_deployment.ipynb**: Notebook used to check the raw data coming from one deployment and see if everything is correct before processing them and to use them.
+* **Comparison_calibrations**: The following notebook compares the error obtained with the points used for the calibration, for all the methods.
+* **Dynamic_GCP_calibration.ipynb**: Notebook which computes and saves results of the Dynamic GCP calibration.
+* **Dynamic_inter_prism_calibration.ipynb**: Notebook which generates the results of the dynamic inter-prism calibration.
+* **Dynamic_inter_prism_calibration_detailed.ipynb**: Notebook to test the dynamic inter-prism calibration with one set of data.
+* **Full_pipeline.ipynb**: Notebook used to compute the pre-processing pipeline on the raw data coming from one deployment.
+* **Groundtruth_generation_ptp_gps.ipynb**: Notebook used to generate the ground truth according to the position of GPS in post-process.
+* **Groundtruth_generation_ptp_prism.ipynb**: Notebook used to generate the ground truth according to the position of prisms in post-process.
+* **Raw_data_saved.ipynb**: Notebook to check the RTS data before applying the interpolation.
+* **Read_time_corrections.ipynb**: Notebook to read and check the time corrections given by each of the RTS.
+* **Sensors_extrinsic_calibration.ipynb**: Notebook used to compute the inter-prism and inter-GPS distance after an experiment, also their positions into a lidar frame if the measures were done.
+* **Static_GCP_calibration.ipynb**: Notebook which computes and saves results of the static GCP calibration.
+* **Two_points_calibration.ipynb**: Notebook which computes and saves results of the two-points calibration.
+* **Two_points_calibration_with_optimization.ipynb**: Notebook which uses a cost function to do the two-points calibration.
 
 ## Scripts
 
