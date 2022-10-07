@@ -32,6 +32,78 @@ The folder `contrib/` is used to store unofficial code which are still been test
 ## Data
 
 The folder `data/` is used to store the unprocessed data coming from different experiments, and also the data post-processed. 
+All the experiment data are stored into a folder which follows a model to process the data easily.
+This model of folder can be copied from the folder `Model_experiments`. The tree of this folder is as following:
+
+``` bash
+.
+├── ablation_tests
+├── figures
+├── filtered_prediction
+├── gps_data
+├── ground_truth
+├── list_error
+├── list_tf
+├── raw_prediction
+├── sensors_extrinsic_calibration
+├── static_points
+└── total_stations
+``` 
+
+### ablation_test
+
+This folder contains the data processed by the pre-processing pipeline to do some ablations tests. The name of the file `1-2-3-4-5-6.txt` refers to the parameters used by the pre-processing pipeline:
+1. `Tau_r`, threshold applied on the prism speed [m/s]
+2. `Tau_a`, threshold applied on the RTS azimuth [deg/s]
+3. `Tau_e`, threshold applied on the RTS elevation [deg/s]
+4. `Tau_s`, threshold applied on the split and merge protocol [s]
+5. `Delta_t`, value to cut the edge of the sub-intervals computed after the split and merge protocol [s]
+6. `Tau_l`, threshold applied on the sub-intervals time [s]
+
+Six values are saved into these files, corresponding to the number of points kept for each ablation tests of the pipeline on the experiment dataset: 
+1. Number of input points
+2. Number of points out after the module 1 of the pre-processing pipeline
+3. Number of points out after the module 1 and 2 of the pre-processing pipeline
+4. Number of points out after the module 2 only of the pre-processing pipeline
+5. Number of points out after the module 1, 2 and 3 of the pre-processing pipeline
+6. Number of points out after the module 2 and 3 of the pre-processing pipeline
+
+### figures
+
+This folder contains figures about the experiments.
+
+### filtered_prediction
+
+This folder contains the data processed and interpolated by the pre-processing pipeline. The name of the file `f-1-2-3-4-5-6-7(-8)_9.txt` refers to the parameters used by the pre-processing pipeline:
+1. `Tau_r`, threshold applied on the prism speed [m/s]
+2. `Tau_a`, threshold applied on the RTS azimuth [deg/s]
+3. `Tau_e`, threshold applied on the RTS elevation [deg/s]
+4. `Tau_s`, threshold applied on the split and merge protocol [s]
+5. `Tau_l`, threshold applied on the sub-intervals time [s]
+6. `Delta_t`, value to cut the edge of the sub-intervals computed after the split and merge protocol [s]
+7. Type of interpolation used. Can be different type of interpolation:
+> * L: linear interpolation
+> * SGP: Gaussian Process computed with the Stheno library
+> * MGPO: Multiple Gaussian Process Output (not studied yet)
+8. If the Gaussian Process is used, this number is the restart number of the Gaussian Process training
+9. ID of the prism
+
+### gps_data
+
+This folder contains GNSS data if the experiment were done outside. Files `.pos` contain post-processed GNSS data (rapid static method).
+Files `gpsfront.csv`, `gpsback.csv` and `gpsmiddle.csv` are the global positions of the GPS in the UTM frame, respectively for the GPS at the front, back and in the middle of the robot.
+Files with `distance` contain the inter-GPS distance of the experiment in meters. Distance 12 refers to the inter-GPS between the GPS in the front and the back. Distance 13 refers to the inter-GPS between the GPS in the front and the middle. Distance 23 refers to the inter-GPS between the GPS in the back and the middle one. 
+
+### ground_truth
+
+This folder contains the ground-truth trajectories of either the lidar on the robot, or the GPSs on the robot.
+
+### list_error
+### list_tf
+### raw_prediction
+### sensors_extrinsic_calibration
+### static_points
+### total_stations
 
 ## Doc
 
