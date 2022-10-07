@@ -30,7 +30,7 @@ This page gives a description about the RTS 2022 Dataset. The following table de
 | 17/07/2022 |5|1.58|:x:|15|:heavy_check_mark:|:heavy_check_mark:|HD2|Tunnel|:x:|
 | 10/09/2022 |9|0.86|:x:|85|:heavy_check_mark:|:heavy_check_mark:|HD2|Tunnel|:x:|
 
-### Notes on deployments
+### Notes about deployments
 
 1. Deployment of 07/03/22 was done under a freezing rain weather.
 2. Deployment of 12/03/22 was done under a snowy weather. Accuracy may have been affected because of the snow reflections.
