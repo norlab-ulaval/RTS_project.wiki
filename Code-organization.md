@@ -96,13 +96,25 @@ Files with `distance` contain the inter-GPS distance of the experiment in meters
 
 ### ground_truth
 
-This folder contains the ground-truth trajectories of either the lidar on the robot, or the GPSs on the robot.
+This folder contains the ground-truth trajectories of either the lidar on the robot, or the GPSs on the robot during the experiment. The ground-truth is generated in the frame of the RTS taken as reference.TUM file format are used: every row has 8 entries containing timestamp (in seconds), position and orientation (as quaternion) with each value separated by a space `timestamp x y z q_x q_y q_z q_w`
 
 ### list_error
+
+This folder contains files which recorded the error metrics used to evaluate the data after the pre-processing pipeline and the extrinsic calibration. All errors are in **millimetres**. 
+
 ### list_tf
+
+This folder contains files which recorded the rigid transformations computed for the evaluation of the data after the pre-processing pipeline and the extrinsic calibration. The values in these files correspond to the pose matrix value stored line by line. The first three lines of the file correspond to the rigid transformation of the RTS taken as reference defined as 1, then the rigid transformation between the RTS 1 and 2, and then the RTS 2 and 3. If more lines are in the files, It will be always other three rigid transformations in the same order as the first three ones.
+
 ### raw_prediction
+
+
 ### sensors_extrinsic_calibration
+
+
 ### static_points
+
+
 ### total_stations
 
 ## Doc
