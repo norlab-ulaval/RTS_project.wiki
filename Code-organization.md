@@ -141,8 +141,18 @@ The next three values are the inter-GPS distance values in meters, respectively 
 
 ### static_points
 
+This folder contains static prism positions in the same generic way defined in the folder `filtered_prediction` or `raw_prediction`.
 
 ### total_stations
+
+This folder contains data about the prism trajectories given by the RTS.
+
+The file `GCP.txt` contains the static GCP positions measured by each RTS to compute the Static GCPs calibration.
+The legend of the data are explained in the file.
+
+The files `raw_data_n.csv` contain the prism positions according to their own RTS frame they were taken.
+
+The files `trimble.csv`contain the prism positions in the RTS frame of reference taken. The method used to compute the rigid transformations to express these data into this common frame is the Static GCPs calibration.
 
 ## Doc
 
