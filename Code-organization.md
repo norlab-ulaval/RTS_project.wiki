@@ -194,4 +194,27 @@ Description of the notebook are explained here:
 
 ## Scripts
 
-The folder `scipts/` is used to store the Python code to process the data coming from the RTS. Each scripts in this folder contains functions which does special processing.
+The folder `scipts/` is used to store the Python code to process the data coming from the RTS. Each scripts in this folder contains functions which does special processing. The tree of this folder is as following:
+
+``` bash
+.
+├── GPs.py
+├── liblie.py
+├── prediction_utils.py
+├── resection_functions.py
+├── theodolite_function.py
+├── theodolite_plot_function.py
+├── theodolite_utils.py
+└── theodolite_values.py
+```
+
+1. **GPs.py**: Contain code about different methods to predict positions with Gaussian Process.
+2. **liblie.py**: Contain function to use Lie Algebra.
+3. **prediction_utils.py**: Contain function related to the interpolation methods.
+4. **resection_functions.py**: Contain function to compute the different extrinsic calibration methods.
+5. **theodolite_function.py**: Contain high level functions.
+6. **theodolite_plot_function.py**: Contain function to plot some results.
+7. **theodolite_utils.py**: Contain low level functions.
+8. **theodolite_values.py**: Contain static values about the experiments done.
+
+
