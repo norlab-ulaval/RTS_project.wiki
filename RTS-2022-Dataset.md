@@ -12,23 +12,23 @@ This page gives a description about the RTS 2022 Dataset. The following table de
 
 |Deployment|Number of experiments|Distance [km]|Two-points resection|Number of static GCPs|Dynamic GCPs calibration|Inter-prism calibration|Robot|Environment|GNSS|
 |:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| 24/02/2022 |1| 1.54|:x:|8|:x:|:heavy_check_mark:|Warthog|Outdoor campus|:heavy_check_mark:|
-| 07/03/2022 |1|0.97|:x:|8|:x:|:heavy_check_mark:|Warthog|Outdoor campus|:heavy_check_mark:|
-| 12/03/2022 |1|2.03|:x:|8|:x:|:heavy_check_mark:|Warthog|Outdoor campus|:heavy_check_mark:|
+| 24/02/2022 |1| 1.58|:x:|8|:x:|:heavy_check_mark:|Warthog|Outdoor campus|:heavy_check_mark:|
+| 07/03/2022 |1|0.98|:x:|8|:x:|:heavy_check_mark:|Warthog|Outdoor campus|:heavy_check_mark:|
+| 12/03/2022 |1|2.06|:x:|8|:x:|:heavy_check_mark:|Warthog|Outdoor campus|:heavy_check_mark:|
 | 14/03/2022 |1|1.98|:x:|8|:x:|:heavy_check_mark:|Warthog|Outdoor campus|:heavy_check_mark:|
 | 16/03/2022 |1|1.24|:x:|20|:x:|:heavy_check_mark:|Warthog|Outdoor campus|:heavy_check_mark:|
-| 31/03/2022 |2|   |:x:|10|:x:|:heavy_check_mark:|Warthog|Outdoor campus|:heavy_check_mark:|
-| 24/04/2022 |2|  |:x:|12-20|:x:|:heavy_check_mark:|Warthog|Forest|:heavy_check_mark:|
-| 05/05/2022 |2|   |:x:|12|:x:|:heavy_check_mark:|HD2|Tunnel|:x:|
-| 13/05/2022 |6|   |:x:|12-15|:x:|:heavy_check_mark:|Warthog|Outdoor campus|:x:|
-| 23/05/2022 |4|   |:x:|12|:x:|:heavy_check_mark:|HD2|Tunnel|:x:|
-| 25/05/2022 |2|   |:x:|12|:x:|:heavy_check_mark:|Warthog|Outdoor campus|:heavy_check_mark:|
-| 22/06/2022 |2|   |:x:|10|:x:|:heavy_check_mark:|Warthog|Outdoor campus|:heavy_check_mark:|
-| 30/06/2022 |2|   |:heavy_check_mark:|38|:x:|:heavy_check_mark:|Warthog|Outdoor campus|:heavy_check_mark:|
-| 11/07/2022 |2|   |:heavy_check_mark:|40|:heavy_check_mark:|:heavy_check_mark:|Warthog |Outdoor campus|:heavy_check_mark:|
-| 15/07/2022 |4|   |:heavy_check_mark:|10|:heavy_check_mark:|:x:|Warthog |Outdoor campus|:heavy_check_mark:|
-| 17/07/2022 |5|   |:x:|15|:heavy_check_mark:|:heavy_check_mark:|HD2|Tunnel|:x:|
-| 10/09/2022 |9|   |:x:|85|:heavy_check_mark:|:heavy_check_mark:|HD2|Tunnel|:x:|
+| 31/03/2022 |2|1.18|:x:|10|:x:|:heavy_check_mark:|Warthog|Outdoor campus|:heavy_check_mark:|
+| 24/04/2022 |2|1.97|:x:|12-20|:x:|:heavy_check_mark:|Warthog|Forest|:heavy_check_mark:|
+| 05/05/2022 |2|0.56|:x:|12|:x:|:heavy_check_mark:|HD2|Tunnel|:x:|
+| 13/05/2022 |6|8.63|:x:|12-15|:x:|:heavy_check_mark:|Warthog|Outdoor campus|:x:|
+| 23/05/2022 |4|0.99|:x:|12|:x:|:heavy_check_mark:|HD2|Tunnel|:x:|
+| 25/05/2022 |2|5.78|:x:|12|:x:|:heavy_check_mark:|Warthog|Outdoor campus|:heavy_check_mark:|
+| 22/06/2022 |2|1.75|:x:|10|:x:|:heavy_check_mark:|Warthog|Outdoor campus|:heavy_check_mark:|
+| 30/06/2022 |2|1.67|:heavy_check_mark:|38|:x:|:heavy_check_mark:|Warthog|Outdoor campus|:heavy_check_mark:|
+| 11/07/2022 |2|1.37|:heavy_check_mark:|40|:heavy_check_mark:|:heavy_check_mark:|Warthog |Outdoor campus|:heavy_check_mark:|
+| 15/07/2022 |4|0.28|:heavy_check_mark:|10|:heavy_check_mark:|:x:|Warthog |Outdoor campus|:heavy_check_mark:|
+| 17/07/2022 |5|1.58|:x:|15|:heavy_check_mark:|:heavy_check_mark:|HD2|Tunnel|:x:|
+| 10/09/2022 |9|0.86|:x:|85|:heavy_check_mark:|:heavy_check_mark:|HD2|Tunnel|:x:|
 
 ### Notes on deployments
 
