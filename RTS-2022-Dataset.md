@@ -40,8 +40,19 @@ The dataset can be downloaded :point_right: [here](http://norlab.s3.valeria.scie
 
 In progress :construction: 
 
-### Topics
+### Relevant topics Warthog
 |    Name   |                     Description                     |
 |:---------:|:---------------------------------------------------:|
-|           |                                                     |
+|/theodolite_master/theodolite_correction_timestamp|         |
+|/theodolite_master/theodolite_data| |
+|/imu/data||
+|/warthog_velocity_controller/odom| |
+
+### Relevant topics Marmotte
+|    Name   |                     Description                     |
+|:---------:|:---------------------------------------------------:|
+|/theodolite_master/theodolite_correction_timestamp|         |
+|/theodolite_master/theodolite_data| |
+|/MTI_imu/data||
+|/odom| |
 
